@@ -1,0 +1,10 @@
+# Build outputs
+atm_system
+test_money
+*.o
+*.out
+
+# IDE
+.idea/
+*.swp
+.DS_Store
